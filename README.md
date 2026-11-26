@@ -1,22 +1,26 @@
 ### zifeiyu
 
-做 AI 工具，两条线：Claude Code 生态的 agent skill 与 CLI，以及内容创作的排版与分析工具。
+做 AI 工具，三条线：视频与演示 Agent Skill、内容创作与信息工具，以及开箱即用的 macOS 启动器与运维脚本。
 
-**内容创作**
+**Agent Skill（视频 / PPT / 效率）**
+
+- **[seedance2.5-prompt-skill](https://github.com/ye4wzp/seedance2.5-prompt-skill)** — 即梦 Seedance 2.0 / 2.5 视频提示词 Agent Skill，新增 2.5 版本路由与 30 秒直出决策树（基于 MapleShaw 上游二开）
+- **[minimax-h3-prompt-skill](https://github.com/ye4wzp/minimax-h3-prompt-skill)** — MiniMax H3（海螺 3）视频提示词决策补齐器，覆盖 T2VA / I2VA / FL2VA / L2VA / Ref2VA 五模式
+- **[zifeiyu-ppt-skill](https://github.com/ye4wzp/zifeiyu-ppt-skill)** — 锁定设计系统的网页 PPT，可确定性导出可编辑 PPTX
+- **[chrome-bookmark-organizer](https://github.com/ye4wzp/chrome-bookmark-organizer)** — AI 辅助分析、归类、重建 Chrome 书签结构
+
+**内容创作与信息工具**
 
 - **[MoPai 墨排](https://github.com/ye4wzp/mopai-markdown)** — 公众号 Markdown 排版工具。13+ 主题、14 平台一键发布、暗色模式、手机预览。纯前端 PWA · [在线使用](https://mopai-markdown.vercel.app)
 - **[chat-analyzer](https://github.com/ye4wzp/chat-analyzer)** — 微信 / QQ / Telegram 聊天记录聚合 + LLM 分析：知识库、联系人打标签、待办看板。本地优先，数据不出机器
+- **[AI 赛事雷达](https://github.com/ye4wzp/ai-contest-radar)** — 聚合国内外 9 大源的 AI 竞赛 / 黑客松 / 创作赛日历，每日自动更新，支持收藏与飞书截止提醒 · [在线访问](https://ye4wzp.github.io/ai-contest-radar/)
 
-**Claude Code / Agent Skill**
+**macOS CLI 启动器 & 工具**
 
-- **[zifeiyu-ppt-skill](https://github.com/ye4wzp/zifeiyu-ppt-skill)** — 锁定设计系统的网页 PPT，可确定性导出可编辑 PPTX
-- **[claude-statusline](https://github.com/ye4wzp/claude-statusline)** — 状态栏显示模型、上下文用量与限流。零网络请求，~12ms 冷启动
-- **[chrome-bookmark-organizer](https://github.com/ye4wzp/chrome-bookmark-organizer)** — AI 辅助分析、归类、重建 Chrome 书签结构
-
-**运维**
-
+- **[Codex Now](https://github.com/ye4wzp/codex-now)** · **[Gemini Now](https://github.com/ye4wzp/gemini-now)** — macOS Finder 工具栏一键启动 Codex CLI / Antigravity CLI（`agy`），进入文件夹点一下即开工
+- **[claude-statusline](https://github.com/ye4wzp/claude-statusline)** — Claude Code 状态栏显示模型、上下文用量与限流。零网络请求，~12ms 冷启动
 - **[vps-init](https://github.com/ye4wzp/vps-init)** · **[vps-migrate](https://github.com/ye4wzp/vps-migrate)** — VPS 初始化加固 / 一键迁移（Docker、Nginx、Cron、Systemd、防火墙、数据库）。单文件零依赖
 
 ---
 
-TypeScript · Vue 3 · Python · Bun　|　偏好本地优先、零依赖、能一个文件跑起来的东西
+TypeScript · Vue 3 · Python · Bun · Swift　|　偏好本地优先、零依赖、能一个文件跑起来的东西

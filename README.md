@@ -6,7 +6,7 @@
 
 - **[seedance2.5-prompt-skill](https://github.com/ye4wzp/seedance2.5-prompt-skill)** — 即梦 Seedance 2.0 / 2.5 视频提示词 Agent Skill，新增 2.5 版本路由与 30 秒直出决策树（基于 MapleShaw 上游二开）
 - **[minimax-h3-prompt-skill](https://github.com/ye4wzp/minimax-h3-prompt-skill)** — MiniMax H3（海螺 3）视频提示词决策补齐器，覆盖 T2VA / I2VA / FL2VA / L2VA / Ref2VA 五模式
-- **[zifeiyu-ppt-skill](https://github.com/ye4wzp/zifeiyu-ppt-skill)** — 锁定设计系统的网页 PPT，可确定性导出可编辑 PPTX
+- **[zifeiyu-ppt-skill](https://github.com/ye4wzp/zifeiyu-ppt-skill)** — 锁定设计系统的网页 PPT，可确定性导出可编辑 PPTX · [在线风格画廊](https://ye4wzp.github.io/zifeiyu-ppt-skill/)
 - **[chrome-bookmark-organizer](https://github.com/ye4wzp/chrome-bookmark-organizer)** — AI 辅助分析、归类、重建 Chrome 书签结构
 
 **内容创作与信息工具**

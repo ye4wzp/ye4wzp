@@ -1,6 +1,10 @@
+<p align="center">
+  <img src="assets/workbench-banner.png" alt="zifeiyu · Open Source Workbench" width="860">
+</p>
+
 ### zifeiyu
 
-做 AI 工具，三条线：视频与演示 Agent Skill、内容创作与信息工具，以及开箱即用的 macOS 启动器与运维脚本。
+做 AI 工具，三条线：视频与演示 Agent Skill、内容创作与信息工具，以及原生桌面工具、跨平台电脑控制与运维脚本。
 
 **Agent Skill（视频 / PPT / 效率）**
 
@@ -16,13 +20,15 @@
 - **[星势 · GitHub 领域趋势榜](https://github.com/ye4wzp/xingshi-radar)** — 按 25 个细分领域 + 2 个无标签黑马雷达追踪近 90 天每日增星，带刷星检测、HN 溯源、MCP Server 与 Agent Skill · [在线访问](https://ye4wzp.github.io/xingshi-radar/)
 - **[AI 赛事雷达](https://github.com/ye4wzp/ai-contest-radar)** — 聚合国内外 9 大源的 AI 竞赛 / 黑客松 / 创作赛日历，每日自动更新，支持收藏与飞书截止提醒 · [在线访问](https://ye4wzp.github.io/ai-contest-radar/)
 
-**macOS CLI 启动器 & 工具**
+**桌面控制、macOS 原生工具 & 运维脚本**
 
+- **[Antigravity Hands](https://github.com/ye4wzp/antigravity-hands)** — 跨平台原生电脑控制插件、MCP Server 与实时 Live Console Sidecar（macOS Swift / Windows C# / Linux Rust），无障碍树批量观测 + 零焦点后台操控 + Set-of-Marks 标注 · [npm](https://www.npmjs.com/package/antigravity-hands)
 - **[Perch](https://github.com/ye4wzp/perch)** — 原生 Swift macOS 菜单栏工具：图标收纳与规则常驻、聚合浮动面板、SMC 硬件功耗监控仪表盘与防休眠控制（~0.011% 空闲 CPU）
+- **[DuoFusion](https://github.com/ye4wzp/DuoFusion)** — Apple Silicon MacBook 铰链传感驱动的 Metal 实时屏幕透视、高斯模糊与渐暗光影引擎（基于 Mac-Duo 二开）
 - **[Codex Now](https://github.com/ye4wzp/codex-now)** · **[Gemini Now](https://github.com/ye4wzp/gemini-now)** — macOS Finder 工具栏一键启动 Codex CLI / Antigravity CLI（`agy`），进入文件夹点一下即开工
 - **[claude-statusline](https://github.com/ye4wzp/claude-statusline)** — Claude Code 状态栏显示模型、上下文用量与限流。零网络请求，~12ms 冷启动
 - **[vps-init](https://github.com/ye4wzp/vps-init)** · **[vps-migrate](https://github.com/ye4wzp/vps-migrate)** — VPS 初始化加固 / 一键迁移（Docker、Nginx、Cron、Systemd、防火墙、数据库）。单文件零依赖
 
 ---
 
-TypeScript · Vue 3 · Python · Bun · Swift　|　偏好本地优先、零依赖、能一个文件跑起来的东西
+TypeScript · Vue 3 · Python · Bun · Swift · Rust　|　偏好本地优先、零依赖、能一个文件跑起来的东西

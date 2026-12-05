@@ -4,6 +4,19 @@
 
 ### zifeiyu
 
+Indie AI builder shipping **Agent Skills, MCP servers, cross-platform Computer Use, and local-first dev tools** · X: [@ye4wzp](https://x.com/ye4wzp)
+
+**Selected Projects**
+
+- **[Antigravity Hands](https://github.com/ye4wzp/antigravity-hands)** — Cross-platform Computer Use plugin & MCP server (macOS Swift / Windows C# / Linux Rust) with AX+OCR hybrid observation, background automation & Set-of-Marks grounding · [npm](https://www.npmjs.com/package/antigravity-hands)
+- **[MoPai](https://github.com/ye4wzp/mopai-markdown)** — Local-first Markdown typesetting PWA + MCP server & CLI with 13+ themes and 14-platform publishing · [Live Demo](https://mopai-markdown.vercel.app) · [EN Docs](https://github.com/ye4wzp/mopai-markdown/blob/main/README.en.md)
+- **[zifeiyu-ppt-skill](https://github.com/ye4wzp/zifeiyu-ppt-skill)** — Design-locked HTML slide deck Agent Skill with deterministic editable PPTX export · [Interactive Style Gallery](https://ye4wzp.github.io/zifeiyu-ppt-skill/) · [EN Docs](https://github.com/ye4wzp/zifeiyu-ppt-skill/blob/main/README.en.md)
+- **[Xingshi Radar](https://github.com/ye4wzp/xingshi-radar)** — Daily GitHub domain trend tracker (25 verticals + dark-horse radar) with star-spike anomaly detection, Hacker News thread linking, MCP server & Agent Skill · [Live Site](https://ye4wzp.github.io/xingshi-radar/)
+- **[chat-analyzer](https://github.com/ye4wzp/chat-analyzer)** — Local-first multi-platform chat aggregation & LLM analysis (knowledge base, auto-tagging, task board) · [EN Docs](https://github.com/ye4wzp/chat-analyzer/blob/main/README.en.md)
+- **[Perch](https://github.com/ye4wzp/perch)** · **[DuoFusion](https://github.com/ye4wzp/DuoFusion)** — Native Swift / Metal macOS utilities (menu bar manager + SMC power telemetry at ~0.011% idle CPU; Apple Silicon lid-angle visual effects)
+
+---
+
 做 AI 工具，三条线：视频与演示 Agent Skill、内容创作与信息工具，以及原生桌面工具、跨平台电脑控制与运维脚本。
 
 **Agent Skill（视频 / PPT / 效率）**
